@@ -6,7 +6,7 @@
     "config:recommended"
   ],
   "schedule": [
-    "* 15 1 * *"
+    "* 15 1 */2 *"
   ],
   "semanticCommits": "enabled",
   "packageRules": [
