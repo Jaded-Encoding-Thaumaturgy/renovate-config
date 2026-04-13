@@ -20,7 +20,8 @@
       "groupName": "GitHub Actions",
       "matchManagers": [
         "github-actions"
-      ]
+      ],
+      "versioning": "semver-coerced"
     }
   ]
 }
